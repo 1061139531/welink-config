@@ -4,7 +4,6 @@
     "enable_mdns":  false,
     "enable_udp":  false,
     "bootstrap_peers":  [
-                            "/dns4/guestbook-maryland-discussions-consequences.trycloudflare.com/tcp/443/wss/p2p/12D3KooWB8dEXHHwVqfUpdP3uqhA8BMkwww6H3K1iWQThYz2MJUN",
-                            "/dns4/welink-entry-2026.loca.lt/tcp/443/wss/p2p/12D3KooWB8dEXHHwVqfUpdP3uqhA8BMkwww6H3K1iWQThYz2MJUN"
+                            "/dns4/guestbook-maryland-discussions-consequences.trycloudflare.com/tcp/443/wss/p2p/12D3KooWB8dEXHHwVqfUpdP3uqhA8BMkwww6H3K1iWQThYz2MJUN"
                         ]
 }
