@@ -4,7 +4,6 @@
     "enable_mdns":  false,
     "enable_udp":  false,
     "bootstrap_peers":  [
-                            "/dns4/roots-john-geological-somewhere.trycloudflare.com/tcp/443/wss/p2p/12D3KooWLYyRQJj7XctwJT6vG2vrq77Xkr1xfNTg43n4kVE4CfxX",
-                            "/dns4/welink-entry-2026.loca.lt/tcp/443/wss/p2p/12D3KooWLYyRQJj7XctwJT6vG2vrq77Xkr1xfNTg43n4kVE4CfxX"
+                            "/dns4/roots-john-geological-somewhere.trycloudflare.com/tcp/443/wss/p2p/12D3KooWLYyRQJj7XctwJT6vG2vrq77Xkr1xfNTg43n4kVE4CfxX"
                         ]
 }
