@@ -4,6 +4,6 @@
     "enable_mdns":  false,
     "enable_udp":  false,
     "bootstrap_peers":  [
-                            "/dns4/evening-out-closer-frame.trycloudflare.com/tcp/443/wss/p2p/12D3KooWLYyRQJj7XctwJT6vG2vrq77Xkr1xfNTg43n4kVE4CfxX"
+                            "/dns4/valued-passenger-handles-turns.trycloudflare.com/tcp/443/wss/p2p/12D3KooWN1vAUPA3K9BtkdEXnD2qtxENDxtC8XxAbxTqZV7AGbnN"
                         ]
 }
