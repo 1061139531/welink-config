@@ -4,6 +4,6 @@
     "enable_mdns":  false,
     "enable_udp":  false,
     "bootstrap_peers":  [
-                            "/dns4/before-causes-decision-indianapolis.trycloudflare.com/tcp/443/wss/p2p/12D3KooWN1vAUPA3K9BtkdEXnD2qtxENDxtC8XxAbxTqZV7AGbnN"
+                            "/dns4/ciao-fits-groups-harper.trycloudflare.com/tcp/443/wss/p2p/12D3KooWN1vAUPA3K9BtkdEXnD2qtxENDxtC8XxAbxTqZV7AGbnN"
                         ]
 }
