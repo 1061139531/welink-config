@@ -4,7 +4,6 @@
     "enable_mdns":  false,
     "enable_udp":  false,
     "bootstrap_peers":  [
-                            "/dns4/draw-characterized-mystery-sen.trycloudflare.com/tcp/443/wss/p2p/12D3KooWCjXdqysbWpCuVyUGkVkUJgRaRMz9NK8nq6XJagXfFRZG",
-                            "/dns4/welink-entry-2026.loca.lt/tcp/443/wss/p2p/12D3KooWCjXdqysbWpCuVyUGkVkUJgRaRMz9NK8nq6XJagXfFRZG"
+                            "/dns4/glory-technique-tutorials-genome.trycloudflare.com/tcp/443/wss/p2p/12D3KooWFEswtQgwq6ed4ypTwgksw4TABH4YxUFfNMkct7FLfezd"
                         ]
 }
