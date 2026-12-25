@@ -4,7 +4,6 @@
     "enable_mdns":  false,
     "enable_udp":  false,
     "bootstrap_peers":  [
-                            "/dns4/pie-organised-gender-sailing.trycloudflare.com/tcp/443/wss/p2p/12D3KooWSV4mgpqeDCsVhkZRgc1gpXLXhjQqHJpHNk6uGyzKgXVq",
                             "/dns4/welink-entry-2026.loca.lt/tcp/443/wss/p2p/12D3KooWSV4mgpqeDCsVhkZRgc1gpXLXhjQqHJpHNk6uGyzKgXVq"
                         ]
 }
