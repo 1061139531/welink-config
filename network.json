@@ -4,6 +4,6 @@
     "enable_mdns":  false,
     "enable_udp":  false,
     "bootstrap_peers":  [
-                            "/dns4/glory-technique-tutorials-genome.trycloudflare.com/tcp/443/wss/p2p/12D3KooWFEswtQgwq6ed4ypTwgksw4TABH4YxUFfNMkct7FLfezd"
+                            "/dns4/welink-entry-2026.loca.lt/tcp/443/wss/p2p/12D3KooWSV4mgpqeDCsVhkZRgc1gpXLXhjQqHJpHNk6uGyzKgXVq"
                         ]
 }
